@@ -1,0 +1,14 @@
+I have windows 10 system inside vmware. 
+I have to provide develop environment so someone can use the vmware system and develop flutter application for windows and android. 
+The problem is that the vmware windows 10 should be run without internet connection.
+There's no network and no internet connection for vmware system.
+
+Can you collect or grab the information how to achieve this goal and write down todo.md.
+The information can be product name along with download link to setup and .bat files to set environment system variables 
+and the setting informations that should be done and so on.
+
+So grab all the informations and put into "E:\env_setup" directory or give me download link that zip the all information.
+
+So If I go towards the todo.md , I will have the vmware windows 10 for my requirement.
+You can reference my current windows 11 system and get information from it. Current windows 11 system is the one that the vmware windows 10 system should have about flutter and visual stduio and androidstudio.
+
