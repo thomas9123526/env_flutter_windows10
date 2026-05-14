@@ -11,4 +11,3 @@ So grab all the informations and put into "E:\env_setup" directory or give me do
 
 So If I go towards the todo.md , I will have the vmware windows 10 for my requirement.
 You can reference my current windows 11 system and get information from it. Current windows 11 system is the one that the vmware windows 10 system should have about flutter and visual stduio and androidstudio.
-
